@@ -1,0 +1,112 @@
+# Quantumult X · 自定义分流，配合 iOS.conf 使用。
+# 同一文件包含 reject、direct、国际AI 和国际网络四种策略。
+
+# 常见广告域名
+host-suffix, doubleclick.net, reject
+host-suffix, googlesyndication.com, reject
+host-suffix, googleadservices.com, reject
+host-suffix, googletagservices.com, reject
+host-suffix, adsrvr.org, reject
+host-suffix, applovin.com, reject
+host-suffix, applvn.com, reject
+host-suffix, unityads.unity3d.com, reject
+host-suffix, gdt.qq.com, reject
+host-suffix, pangolin-sdk-toutiao.com, reject
+host, mobads.baidu.com, reject
+host, ad.12306.cn, reject
+
+# ChatGPT 网页、iOS 客户端、API、Codex、文件和语音相关域名
+host-suffix, chatgpt.com, 国际AI
+host-suffix, openai.com, 国际AI
+host-suffix, oaistatic.com, 国际AI
+host-suffix, oaiusercontent.com, 国际AI
+host-suffix, oaistatsig.com, 国际AI
+host-suffix, openaimerge.com, 国际AI
+host-suffix, openai.com.cdn.cloudflare.net, 国际AI
+host-suffix, chatgpt.livekit.cloud, 国际AI
+host-suffix, host.livekit.cloud, 国际AI
+host-suffix, turn.livekit.cloud, 国际AI
+host-suffix, sora.com, 国际AI
+host, openaiassets.blob.core.windows.net, 国际AI
+host, production-openaicom-storage.azureedge.net, 国际AI
+host, openaicomproductionae4b.blob.core.windows.net, 国际AI
+
+# Claude 和文件预览
+host-suffix, anthropic.com, 国际AI
+host-suffix, claude.ai, 国际AI
+host-suffix, claude.com, 国际AI
+host-suffix, claude.app, 国际AI
+host-suffix, claude.site, 国际AI
+host-suffix, claudeusercontent.com, 国际AI
+host-suffix, claudemcpcontent.com, 国际AI
+host-suffix, claudemcpclient.com, 国际AI
+
+# Gemini、AI Studio 和 NotebookLM
+host-suffix, gemini.google.com, 国际AI
+host-suffix, gemini.google, 国际AI
+host-suffix, gemini.gstatic.com, 国际AI
+host-suffix, ai.google.dev, 国际AI
+host-suffix, aistudio.google.com, 国际AI
+host-suffix, generativelanguage.googleapis.com, 国际AI
+host-suffix, notebooklm.google.com, 国际AI
+host-suffix, notebooklm.google, 国际AI
+host, notebooklm-pa.googleapis.com, 国际AI
+host, notebooklm.googleapis.com, 国际AI
+host, geminiweb-pa.clients.google.com, 国际AI
+host, geminiweb-pa.clients6.google.com, 国际AI
+host, alkalimakersuite-pa.clients.google.com, 国际AI
+host, alkalimakersuite-pa.clients6.google.com, 国际AI
+host, webchannel-alkalimakersuite-pa.clients6.google.com, 国际AI
+host, robinfrontend-pa.googleapis.com, 国际AI
+host, aisandbox-pa.googleapis.com, 国际AI
+host, cloudcode-pa.googleapis.com, 国际AI
+
+# 共用的登录和验证端点。其他应用调用这些域名时也会使用国际AI节点。
+host, accounts.google.com, 国际AI
+host, oauth2.googleapis.com, 国际AI
+host, challenges.cloudflare.com, 国际AI
+host, cdn.workos.com, 国际AI
+host, forwarder.workos.com, 国际AI
+host, frontend-apps-multi-region.workos.com, 国际AI
+host, images.workoscdn.com, 国际AI
+host, setup.workos.com, 国际AI
+
+# 其他国际 AI 和编程助手
+host-suffix, perplexity.ai, 国际AI
+host-suffix, perplexity.com, 国际AI
+host-suffix, grok.com, 国际AI
+host-suffix, grok.x.com, 国际AI
+host-suffix, x.ai, 国际AI
+host-suffix, poe.com, 国际AI
+host-suffix, openrouter.ai, 国际AI
+host-suffix, copilot.microsoft.com, 国际AI
+host-suffix, copilot.cloud.microsoft, 国际AI
+host-suffix, githubcopilot.com, 国际AI
+host, copilot-proxy.githubusercontent.com, 国际AI
+host, copilotprodattachments.blob.core.windows.net, 国际AI
+host, production-copilot-host-westus.webpubsub.azure.com, 国际AI
+host-suffix, cursor.sh, 国际AI
+host-suffix, cursor.com, 国际AI
+host-suffix, cursorapi.com, 国际AI
+
+# 常用国内 AI，避免被境外顶级域名规则分走
+host-suffix, deepseek.com, direct
+host-suffix, kimi.com, direct
+host-suffix, kimi.moonshot.cn, direct
+host-suffix, moonshot.cn, direct
+host-suffix, doubao.com, direct
+host-suffix, tongyi.aliyun.com, direct
+host-suffix, chatglm.cn, direct
+
+# 苹果推送、系统网络检测和常用下载服务
+host, captive.apple.com, direct
+host, www.apple.com, direct
+host-suffix, push.apple.com, direct
+host-suffix, itunes.apple.com, direct
+host-suffix, apps.apple.com, direct
+host-suffix, mzstatic.com, direct
+host-suffix, cdn-apple.com, direct
+host-suffix, icloud.com.cn, direct
+
+# GitHub 通用 API 使用普通境外线路
+host, api.github.com, 国际网络
