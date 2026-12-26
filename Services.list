@@ -1,0 +1,185 @@
+# Quantumult X · 配合新版 iOS.conf 使用，保留每行自带的策略。
+
+# Gemini 客户端、Claude 内容及工具调用补充。主站、登录和文件请求在 Rules.list。
+host, webchannel-alkalimakersuite-pa.clients.google.com, 国际AI
+host, appsgenaiserver-pa.clients.google.com, 国际AI
+host, appsgenaiserver-pa.clients6.google.com, 国际AI
+host, appsgenaiserver-pa.googleapis.com, 国际AI
+host, labstailwind.pa.googleapis.com, 国际AI
+host, cloudaicompanion.googleapis.com, 国际AI
+host-suffix, claude.dev, 国际AI
+host-suffix, claude.new, 国际AI
+host-suffix, claudepages.dev, 国际AI
+host-suffix, anthropic.team, 国际AI
+host-suffix, chatgpt.site, 国际AI
+host-suffix, searchgpt.com, 国际AI
+
+# Telegram 与常用客户端
+host, api.swiftgram.app, 社交网络
+host, api.imem.app, 社交网络
+host-suffix, t.me, 社交网络
+host-suffix, telegram.org, 社交网络
+host-suffix, telegram.me, 社交网络
+host-suffix, telegram.dog, 社交网络
+host-suffix, telegram.space, 社交网络
+host-suffix, telegramdownload.com, 社交网络
+host-suffix, telegra.ph, 社交网络
+host-suffix, telegram-cdn.org, 社交网络
+host-suffix, cdn-telegram.org, 社交网络
+host-suffix, tdesktop.com, 社交网络
+host-suffix, telesco.pe, 社交网络
+host-suffix, tx.me, 社交网络
+host-suffix, tg.dev, 社交网络
+host-suffix, graph.org, 社交网络
+# Telegram 服务端 IP 段来源 https://core.telegram.org/resources/cidr.txt
+ip-cidr, 91.108.56.0/22, 社交网络
+ip-cidr, 91.108.4.0/22, 社交网络
+ip-cidr, 91.108.8.0/22, 社交网络
+ip-cidr, 91.108.16.0/22, 社交网络
+ip-cidr, 91.108.12.0/22, 社交网络
+ip-cidr, 149.154.160.0/20, 社交网络
+ip-cidr, 91.105.192.0/23, 社交网络
+ip-cidr, 91.108.20.0/22, 社交网络
+ip-cidr, 185.76.151.0/24, 社交网络
+ip6-cidr, 2001:b28:f23d::/48, 社交网络
+ip6-cidr, 2001:b28:f23f::/48, 社交网络
+ip6-cidr, 2001:67c:4e8::/48, 社交网络
+ip6-cidr, 2001:b28:f23c::/48, 社交网络
+ip6-cidr, 2a0a:f280::/32, 社交网络
+
+# Instagram、Facebook、Messenger、Threads、WhatsApp
+host, developers.facebook.com, 社交网络
+host-suffix, instagram.com, 社交网络
+host-suffix, cdninstagram.com, 社交网络
+host-suffix, instagr.am, 社交网络
+host-suffix, facebook.com, 社交网络
+host-suffix, facebook.net, 社交网络
+host-suffix, fb.com, 社交网络
+host-suffix, fb.me, 社交网络
+host-suffix, fbcdn.net, 社交网络
+host-suffix, fbsbx.com, 社交网络
+host-suffix, fb.watch, 社交网络
+host-suffix, messenger.com, 社交网络
+host-suffix, m.me, 社交网络
+host-suffix, threads.com, 社交网络
+host-suffix, threads.net, 社交网络
+host-suffix, whatsapp.com, 社交网络
+host-suffix, whatsapp.net, 社交网络
+host-suffix, wa.me, 社交网络
+
+# X、Discord、Reddit、Signal、LINE 和 TikTok 国际版。Grok 由前面的 AI 规则处理。
+host-suffix, x.com, 社交网络
+host-suffix, twitter.com, 社交网络
+host-suffix, t.co, 社交网络
+host-suffix, twimg.com, 社交网络
+host-suffix, twittervideo.com, 社交网络
+host-suffix, discord.com, 社交网络
+host-suffix, discordapp.com, 社交网络
+host-suffix, discordapp.net, 社交网络
+host-suffix, discord.gg, 社交网络
+host-suffix, discord.media, 社交网络
+host-suffix, discordcdn.com, 社交网络
+host-suffix, reddit.com, 社交网络
+host-suffix, redd.it, 社交网络
+host-suffix, redditmedia.com, 社交网络
+host-suffix, redditstatic.com, 社交网络
+host-suffix, signal.org, 社交网络
+host-suffix, signal.art, 社交网络
+host-suffix, line.me, 社交网络
+host-suffix, line-apps.com, 社交网络
+host-suffix, line-scdn.net, 社交网络
+host-suffix, tiktok.com, 社交网络
+host-suffix, tiktokv.com, 社交网络
+host-suffix, tiktokcdn.com, 社交网络
+host-suffix, tiktokcdn-us.com, 社交网络
+host-suffix, tiktokapis.com, 社交网络
+
+# YouTube 与 YouTube Music
+host, yt3.ggpht.com, 国际媒体
+host, yt4.ggpht.com, 国际媒体
+host-suffix, youtube.com, 国际媒体
+host-suffix, youtu.be, 国际媒体
+host-suffix, youtube-nocookie.com, 国际媒体
+host-suffix, googlevideo.com, 国际媒体
+host-suffix, ytimg.com, 国际媒体
+host-suffix, youtubei.googleapis.com, 国际媒体
+host-suffix, youtube.googleapis.com, 国际媒体
+host-suffix, youtubemusic.com, 国际媒体
+host-suffix, youtubeeducation.com, 国际媒体
+
+# Netflix、Disney+、Max、Prime Video、Hulu
+host, netflix.com.edgesuite.net, 国际媒体
+host, wmff.warnermediacdn.com, 国际媒体
+host-suffix, netflix.com, 国际媒体
+host-suffix, netflix.net, 国际媒体
+host-suffix, nflxext.com, 国际媒体
+host-suffix, nflximg.com, 国际媒体
+host-suffix, nflximg.net, 国际媒体
+host-suffix, nflxso.net, 国际媒体
+host-suffix, nflxvideo.net, 国际媒体
+host-suffix, nflxsearch.net, 国际媒体
+host-suffix, disneyplus.com, 国际媒体
+host-suffix, disney-plus.net, 国际媒体
+host-suffix, dssott.com, 国际媒体
+host-suffix, bamgrid.com, 国际媒体
+host-suffix, disneyplus.disney.co.jp, 国际媒体
+host-suffix, hbo.com, 国际媒体
+host-suffix, hbomax.com, 国际媒体
+host-suffix, max.com, 国际媒体
+host-suffix, hbonow.com, 国际媒体
+host-suffix, hbogo.com, 国际媒体
+host-suffix, maxgo.com, 国际媒体
+host-suffix, primevideo.com, 国际媒体
+host-suffix, amazonvideo.com, 国际媒体
+host-suffix, aiv-cdn.net, 国际媒体
+host-suffix, aiv-delivery.net, 国际媒体
+host-suffix, hulu.com, 国际媒体
+host-suffix, huluim.com, 国际媒体
+host-suffix, hulustream.com, 国际媒体
+
+# Spotify、Twitch、巴哈姆特
+host, spotify.map.fastly.net, 国际媒体
+host, spotify.com.edgesuite.net, 国际媒体
+host, bahamut.akamaized.net, 国际媒体
+host-suffix, spotify.com, 国际媒体
+host-suffix, spotify.net, 国际媒体
+host-suffix, spotifycdn.com, 国际媒体
+host-suffix, spotifycdn.net, 国际媒体
+host-suffix, scdn.co, 国际媒体
+host-suffix, spoti.fi, 国际媒体
+host-suffix, pscdn.co, 国际媒体
+host-suffix, twitch.tv, 国际媒体
+host-suffix, ttvnw.net, 国际媒体
+host-suffix, twitchcdn.net, 国际媒体
+host-suffix, jtvnw.net, 国际媒体
+host-suffix, gamer.com.tw, 国际媒体
+host-suffix, bahamut.com.tw, 国际媒体
+
+# 哔哩哔哩默认直连，需要时可手动切换港、台
+host-suffix, bilibili.com, 哔哩哔哩
+host-suffix, bilibili.tv, 哔哩哔哩
+host-suffix, bilibili.cn, 哔哩哔哩
+host-suffix, bilivideo.com, 哔哩哔哩
+host-suffix, bilivideo.cn, 哔哩哔哩
+host-suffix, biliapi.net, 哔哩哔哩
+host-suffix, biliapi.com, 哔哩哔哩
+host-suffix, bilicdn1.com, 哔哩哔哩
+host-suffix, hdslb.com, 哔哩哔哩
+host-suffix, b23.tv, 哔哩哔哩
+host-suffix, acgvideo.com, 哔哩哔哩
+host-suffix, biligame.com, 哔哩哔哩
+
+# 苹果服务默认直连。网络检测、推送和常用商店下载保留原有直连规则。
+host-suffix, apple.com, 苹果服务
+host-suffix, apple.cn, 苹果服务
+host-suffix, apple.com.cn, 苹果服务
+host-suffix, icloud.com, 苹果服务
+host-suffix, icloud.net, 苹果服务
+host-suffix, icloud-content.com, 苹果服务
+host-suffix, apple-cloudkit.com, 苹果服务
+host-suffix, me.com, 苹果服务
+host-suffix, apple-dns.net, 苹果服务
+host-suffix, apple-mapkit.com, 苹果服务
+host-suffix, aaplimg.com, 苹果服务
+host-suffix, appstore.com, 苹果服务
+host-suffix, itunes.com, 苹果服务
