@@ -1,0 +1,119 @@
+# 圈X · 策略分流。请保留各条规则自己的策略。
+# AI 主站与专用接口，先于 x.com 处理 Grok。
+host-suffix, openai.com, AI服务
+host-suffix, chatgpt.com, AI服务
+host-suffix, oaiusercontent.com, AI服务
+host-suffix, oaistatic.com, AI服务
+host-suffix, oaistatsig.com, AI服务
+host-suffix, anthropic.com, AI服务
+host-suffix, claude.ai, AI服务
+host-suffix, claude.com, AI服务
+host-suffix, claudeusercontent.com, AI服务
+host-suffix, gemini.google.com, AI服务
+host-suffix, gemini.google, AI服务
+host-suffix, aistudio.google.com, AI服务
+host-suffix, generativelanguage.googleapis.com, AI服务
+host-suffix, grok.x.com, AI服务
+host-suffix, grok.com, AI服务
+host-suffix, x.ai, AI服务
+
+# 影音与音乐。避免谷歌通用接口规则收走 YouTube 的播放请求。
+host, youtubei.googleapis.com, 国际媒体
+host, youtube.googleapis.com, 国际媒体
+host-suffix, youtube.com, 国际媒体
+host-suffix, youtu.be, 国际媒体
+host-suffix, ytimg.com, 国际媒体
+host-suffix, googlevideo.com, 国际媒体
+host-suffix, spotify.com, 国际媒体
+host-suffix, scdn.co, 国际媒体
+host-suffix, spotifycdn.com, 国际媒体
+
+# 哔哩哔哩及视频资源直连。
+host-suffix, bilibili.com, direct
+host-suffix, biliapi.com, direct
+host-suffix, biliapi.net, direct
+host-suffix, bilivideo.com, direct
+host-suffix, bilivideo.cn, direct
+host-suffix, hdslb.com, direct
+host-suffix, b23.tv, direct
+
+# Telegram 与常用客户端
+host, api.swiftgram.app, 社交网络
+host, api.imem.app, 社交网络
+host-suffix, t.me, 社交网络
+host-suffix, telegram.org, 社交网络
+host-suffix, telegram.me, 社交网络
+host-suffix, telegram.dog, 社交网络
+host-suffix, telegram.space, 社交网络
+host-suffix, telegramdownload.com, 社交网络
+host-suffix, telegra.ph, 社交网络
+host-suffix, telegram-cdn.org, 社交网络
+host-suffix, cdn-telegram.org, 社交网络
+host-suffix, tdesktop.com, 社交网络
+host-suffix, telesco.pe, 社交网络
+host-suffix, tx.me, 社交网络
+host-suffix, tg.dev, 社交网络
+host-suffix, graph.org, 社交网络
+# Telegram 服务端 IP 段来源 https://core.telegram.org/resources/cidr.txt
+ip-cidr, 91.108.56.0/22, 社交网络
+ip-cidr, 91.108.4.0/22, 社交网络
+ip-cidr, 91.108.8.0/22, 社交网络
+ip-cidr, 91.108.16.0/22, 社交网络
+ip-cidr, 91.108.12.0/22, 社交网络
+ip-cidr, 149.154.160.0/20, 社交网络
+ip-cidr, 91.105.192.0/23, 社交网络
+ip-cidr, 91.108.20.0/22, 社交网络
+ip-cidr, 185.76.151.0/24, 社交网络
+ip6-cidr, 2001:b28:f23d::/48, 社交网络
+ip6-cidr, 2001:b28:f23f::/48, 社交网络
+ip6-cidr, 2001:67c:4e8::/48, 社交网络
+ip6-cidr, 2001:b28:f23c::/48, 社交网络
+ip6-cidr, 2a0a:f280::/32, 社交网络
+
+# Instagram、Facebook、Messenger、Threads、WhatsApp
+host, connect.facebook.net, 社交网络
+host, developers.facebook.com, 社交网络
+host-suffix, instagram.com, 社交网络
+host-suffix, cdninstagram.com, 社交网络
+host-suffix, instagr.am, 社交网络
+host-suffix, facebook.com, 社交网络
+host-suffix, facebook.net, 社交网络
+host-suffix, fb.com, 社交网络
+host-suffix, fb.me, 社交网络
+host-suffix, fbcdn.net, 社交网络
+host-suffix, fbsbx.com, 社交网络
+host-suffix, fb.watch, 社交网络
+host-suffix, messenger.com, 社交网络
+host-suffix, m.me, 社交网络
+host-suffix, threads.com, 社交网络
+host-suffix, threads.net, 社交网络
+host-suffix, whatsapp.com, 社交网络
+host-suffix, whatsapp.net, 社交网络
+host-suffix, wa.me, 社交网络
+
+# X、Discord、Reddit、Signal、LINE 和 TikTok 国际版。Grok 由前面的 AI 规则处理。
+host-suffix, x.com, 社交网络
+host-suffix, twitter.com, 社交网络
+host-suffix, t.co, 社交网络
+host-suffix, twimg.com, 社交网络
+host-suffix, twittervideo.com, 社交网络
+host-suffix, discord.com, 社交网络
+host-suffix, discordapp.com, 社交网络
+host-suffix, discordapp.net, 社交网络
+host-suffix, discord.gg, 社交网络
+host-suffix, discord.media, 社交网络
+host-suffix, discordcdn.com, 社交网络
+host-suffix, reddit.com, 社交网络
+host-suffix, redd.it, 社交网络
+host-suffix, redditmedia.com, 社交网络
+host-suffix, redditstatic.com, 社交网络
+host-suffix, signal.org, 社交网络
+host-suffix, signal.art, 社交网络
+host-suffix, line.me, 社交网络
+host-suffix, line-apps.com, 社交网络
+host-suffix, line-scdn.net, 社交网络
+host-suffix, tiktok.com, 社交网络
+host-suffix, tiktokv.com, 社交网络
+host-suffix, tiktokcdn.com, 社交网络
+host-suffix, tiktokcdn-us.com, 社交网络
+host-suffix, tiktokapis.com, 社交网络
