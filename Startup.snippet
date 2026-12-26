@@ -1,0 +1,60 @@
+# Quantumult X · 开屏去广告
+# 本资源只使用精确主机名和 URL 拒绝规则，不加载脚本。
+# 启用后，圈X会解密列出的主机的 HTTPS 流量。仅匹配下列路径的请求会被拦截。
+# 接口参考 ddgksf2013 的 StartUpAds、BiliBiliAdsLite 和 XiaoHongShuAds。
+# 如出现加载异常，可在「重写」中停用本资源后重连。
+hostname = app.bilibili.com, edith.xiaohongshu.com, api.zhihu.com, api.douban.com, r.inews.qq.com, guide-acs.m.taobao.com, acs.m.goofish.com, api.m.jd.com, api.pinduoduo.com, api.yangkeduo.com, wmapi.meituan.com, maicai.api.ddxq.mobi, api.mcd.cn, gateway.cotticoffee.com, shop-api.retail.mi.com, support.you.163.com, homefront.qunar.com, bbs-api.miyoushe.com
+
+# 哔哩哔哩
+^https://app\.bilibili\.com/x/v2/splash/(?:show|list)/?(?:\?|$) url reject-200
+
+# 小红书
+^https://edith\.xiaohongshu\.com/api/sns/v\d+/system_service/splash(?:_config)?/?(?:\?|$) url reject-200
+
+# 知乎
+^https://api\.zhihu\.com/commercial_api/launch_v2/?(?:\?|$) url reject-dict
+
+# 豆瓣
+^https://api\.douban\.com/v2/app_ads/splash/?(?:\?|$) url reject-200
+
+# 腾讯新闻
+^https://r\.inews\.qq\.com/getSplash/?(?:\?|$) url reject-200
+
+# 淘宝
+^https://guide\-acs\.m\.taobao\.com/gw/mtop\.taobao\.wireless\.home\.splash\.awesome\.get(?:/|\?|$) url reject-200
+
+# 闲鱼
+^https://acs\.m\.goofish\.com/gw/mtop\.[a-zA-Z0-9_.-]*splash\.ads(?:/|\?|$) url reject-200
+
+# 京东
+^https://api\.m\.jd\.com/client\.action\?(?:[^&#]*&)*functionId=(?:home_launchConfig|queryMaterialAdverts)(?:&|$) url reject-200
+
+# 拼多多
+^https://api\.pinduoduo\.com/api/cappuccino/splash/?(?:\?|$) url reject-200
+
+# 拼多多备用域名
+^https://api\.yangkeduo\.com/api/cappuccino/splash/?(?:\?|$) url reject-200
+
+# 美团外卖
+^https://wmapi\.meituan\.com/api/v\d+/(?:openscreen|startpicture)/?(?:\?|$) url reject-200
+
+# 叮咚买菜
+^https://maicai\.api\.ddxq\.mobi/advert/startUpScreen/?(?:\?|$) url reject-200
+
+# 麦当劳
+^https://api\.mcd\.cn/bff/portal/home/splash/?(?:\?|$) url reject-200
+
+# 库迪咖啡
+^https://gateway\.cotticoffee\.com/cotti-capi/customer/position/list\?(?:[^&#]*&)*code=cotti-launch-window(?:&|$) url reject-200
+
+# 小米商城
+^https://shop\-api\.retail\.mi\.com/mtop/navi/skywheel/mishop/splash/?(?:\?|$) url reject-200
+
+# 网易严选
+^https://support\.you\.163\.com/xhr/boot/getBootMedia\.json(?:\?|$) url reject-200
+
+# 去哪儿
+^https://homefront\.qunar\.com/front/splash/ad/?(?:\?|$) url reject-200
+
+# 米游社
+^https://bbs\-api\.miyoushe\.com/apihub/api/getAppSplash/?(?:\?|$) url reject-200
